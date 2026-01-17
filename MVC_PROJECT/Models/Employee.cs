@@ -9,6 +9,8 @@ namespace MVC_PROJECT.Models
         public int Id { get; set; }
         public string Name { get; set; }=null!;
         public int Salary { get; set; }
+         
+        public int Age { get; set; }
         public string City { get; set; } = null!;
     }
 }
